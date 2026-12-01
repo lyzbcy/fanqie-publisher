@@ -8,6 +8,7 @@
 
 - 支持：合订稿拆章、逐章哈希清单、最低字数预检、后台查重、确认前暂停、定时或立即单章发布、发布账本与结果截图；指定分卷并跨卷核对连续章号。
 - 不支持：自动创建长篇作品、自动选择分类、自动上传封面。
+- 完结收束及从已审核定时章后接排，按 [专项指南](references/finish-and-schedule.md) 执行；现有CLI的“前章已公开”门禁保持不变，不能据支持单章定时就宣称已支持连续定时队列。平台作品完结与末章排期分别核验。
 - `src/publish.js` 与 `src/index.js` 中的 `createWork` 是旧短故事流程，不能用于长篇建书。
 
 ## 安装
@@ -27,7 +28,7 @@ npm install
   --remote-debugging-port=9333 `
   '--user-data-dir=E:\path\to\fanqie-publisher\browser-data' `
   --no-first-run --no-default-browser-check `
-  'https://fanqienovel.com/writer/zone/'
+  'https://fanqienovel.com/main/writer/home'
 ```
 
 在打开的窗口中完成扫码登录。`browser-data/` 含登录 Cookie，已加入 `.gitignore`。
